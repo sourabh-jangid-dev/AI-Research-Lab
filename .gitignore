@@ -1,0 +1,37 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local research exports and secrets
+.env
+.env.*
+!.env.example
+notes-private/
+research-exports/
+*.jsonl
+*.sqlite
+*.db
+
+# Generated media and local caches
+*.mp4
+*.mov
+*.webm
+*.tmp
+*.bak
+site/_build/
+.cache/
+
+# Python and Node tooling, if used for experiments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+dist/
+coverage/
